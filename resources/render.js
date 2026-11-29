@@ -1,4 +1,4 @@
-const TAG_LABELS = { free: "Free", hard: "Hard" };
+const TAG_LABELS = { free: "Free", hard: "Hard", partial: "Partially Paywalled", signup: "Free with sign-up", subscription: "Free + Subscription Model" };
 
 function renderResourceItem(item) {
   const wrap = document.createElement("div");

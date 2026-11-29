@@ -540,7 +540,7 @@ const RESOURCE_DATA = [
     "title": "AoPS Olympiad Archive",
     "url": "https://artofproblemsolving.com/wiki/index.php/Olympiad_Archive",
     "tags": ["free"],
-    "note": "The largest archive of past competition problems from essentially every contest worldwide, with community solutions. The archive alone justifies the account."
+    "note": "The largest archive of past competition problems from essentially every contest worldwide, with community solutions. Free to read, no account needed."
   },
   {
     "id": "maths-napkin",
@@ -706,6 +706,14 @@ const RESOURCE_DATA = [
     "note": "Every International Mathematical Olympiad problem set since 1959, hosted by the IMO's own official site. The shortlists (harder problems the jury considered but did not use) are worth just as much practice time as the actual papers."
   },
   {
+    "id": "maths-aops-contest-collections",
+    "group": "maths-olympiad-pastpapers",
+    "title": "AoPS Contest Collections",
+    "url": "https://artofproblemsolving.com/community/c13_contests",
+    "tags": ["free"],
+    "note": "Past problems from almost every maths contest in the world, sorted into International Contests, National and Regional Contests, National Olympiads and Junior Olympiads. Open a contest, then a year, and every problem is listed with a view topic link next to it that takes you to the full discussion and solutions from other students. No account needed to read any of it. Try the problem first, then open the thread."
+  },
+  {
     "id": "maths-mods",
     "group": "maths-olympiad-communities",
     "title": "Mathematical Olympiads Discord (MODS)",
@@ -717,9 +725,9 @@ const RESOURCE_DATA = [
     "id": "maths-aops-forums",
     "group": "maths-olympiad-communities",
     "title": "AoPS Forums",
-    "url": "https://artofproblemsolving.com/community/c13_contests",
+    "url": "https://artofproblemsolving.com/community",
     "tags": ["free"],
-    "note": "The discussion side of the same community behind the AoPS archive above - hundreds of thousands of posts spanning middle school through graduate level, sorted by contest and topic."
+    "note": "The discussion side of the same community behind the AoPS archive above - hundreds of thousands of posts spanning middle school through graduate level. High School Olympiads is the forum you want for olympiad problems, and Contests &amp; Programs is where people ask how to prepare. Reading is open to everyone, you only need a free account to post."
   },
   {
     "id": "maths-se",
@@ -1222,5 +1230,341 @@ const RESOURCE_DATA = [
     "url": "https://www.reddit.com/r/biology/",
     "tags": ["free"],
     "note": "General biology community, useful for the wider \"why does this matter\" context that a syllabus rarely bothers to explain."
+  },
+  {
+    "id": "reading-quanta",
+    "group": "reading-general",
+    "title": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/",
+    "tags": ["free"],
+    "note": "It covers new research in physics, maths, biology and computer science. The writers actually explain the idea instead of just reporting that something happened. Pick a subject from the menu at the top. If a long feature feels like a lot at first, try Explainers in the same menu. They're shorter and fill in the background."
+  },
+  {
+    "id": "reading-sciam",
+    "group": "reading-general",
+    "title": "Scientific American",
+    "url": "https://www.scientificamerican.com/",
+    "tags": ["subscription"],
+    "note": "It's been around since 1845, and it's still written for people who aren't specialists. You can browse by subject from the menu, like Space &amp; Physics, Math or Chemistry. You get a few articles free before it asks you to subscribe, so we'd open the ones you actually want to read rather than skimming through."
+  },
+  {
+    "id": "reading-newscientist",
+    "group": "reading-general",
+    "title": "New Scientist",
+    "url": "https://www.newscientist.com/",
+    "tags": ["signup"],
+    "note": "It's weekly science news across pretty much every field. It asks you to make a free account before you can read, and that's all you need. You can ignore the subscription offers."
+  },
+  {
+    "id": "reading-nature-news",
+    "group": "reading-general",
+    "title": "Nature News",
+    "url": "https://www.nature.com/news",
+    "tags": ["signup"],
+    "note": "This is the news side of the journal <em>Nature</em>. We like it because it's what researchers themselves are reading and talking about that week. After a few stories it asks you to log in or make a free account, and that's enough to keep reading."
+  },
+  {
+    "id": "reading-sciencenews",
+    "group": "reading-general",
+    "title": "Science News",
+    "url": "https://www.sciencenews.org/",
+    "tags": ["free"],
+    "note": "It's short pieces on new research from the Society for Science. They're the same people who run Regeneron ISEF. Use All Topics in the menu to browse by field."
+  },
+  {
+    "id": "reading-knowable",
+    "group": "reading-general",
+    "title": "Knowable Magazine",
+    "url": "https://knowablemagazine.org/",
+    "tags": ["free"],
+    "note": "These are explainers written together with the researchers who did the work. It's published by Annual Reviews, and there's no paywall. Pick a section from the top, like Physical World, Living World or Health &amp; Disease. We'd start with the Explained series in the menu."
+  },
+  {
+    "id": "reading-nautilus",
+    "group": "reading-general",
+    "title": "Nautilus",
+    "url": "https://nautil.us/",
+    "tags": ["signup"],
+    "note": "It's longer essays that tie science to philosophy, history and how people think. It's slower reading than a news site, and honestly that's why we like it. After a few articles it asks you to register, which is free. You can skip the subscription offers."
+  },
+  {
+    "id": "reading-conversation",
+    "group": "reading-general",
+    "title": "The Conversation",
+    "url": "https://theconversation.com/global",
+    "tags": ["free"],
+    "note": "These are articles by academics about their own field. They're edited so anyone can follow them. It's free and there are no ads. The link opens a page asking you to pick an edition. Any of them works. Then look for the science section in that edition's menu."
+  },
+  {
+    "id": "reading-undark",
+    "group": "reading-general",
+    "title": "Undark",
+    "url": "https://undark.org/",
+    "tags": ["free"],
+    "note": "It's science journalism about the parts of science you usually won't find in a textbook. Think policy, ethics, who funds what, and what happens when research goes wrong. It's free. In the topic list in the menu, Math &amp; Physics and Natural Sciences are the most relevant for you."
+  },
+  {
+    "id": "reading-smithsonian",
+    "group": "reading-general",
+    "title": "Smithsonian Magazine - Science & Nature",
+    "url": "https://www.smithsonianmag.com/category/science-nature/",
+    "tags": ["free"],
+    "note": "This is simply general science and nature stories from the Smithsonian Institution. It's lighter than the rest of this list, which is fine when you just want something to read and not study. The link takes you straight to the science section."
+  },
+  {
+    "id": "reading-physicsworld",
+    "group": "reading-physics",
+    "title": "Physics World",
+    "url": "https://physicsworld.com/",
+    "tags": ["free"],
+    "note": "The Institute of Physics' magazine. It has news and features across all of physics, written for people who know some physics but aren't specialists. Pick a field from the menu, like Astronomy and space, Quantum, or Particle and nuclear. There's a physics puzzle under Puzzles too."
+  },
+  {
+    "id": "reading-physicstoday",
+    "group": "reading-physics",
+    "title": "Physics Today",
+    "url": "https://physicstoday.aip.org/",
+    "tags": ["free", "hard"],
+    "note": "The American Institute of Physics' magazine. It's written for working physicists, so parts of it assume university physics. We'd come back to it once the rest of this section feels easy."
+  },
+  {
+    "id": "reading-cern",
+    "group": "reading-physics",
+    "title": "CERN News",
+    "url": "https://home.cern/news",
+    "tags": ["free"],
+    "note": "This is news straight from the lab that runs the Large Hadron Collider. Before the news though, we'd read the Physics pages under Science in the menu. They explain the Standard Model, the Higgs boson and dark matter from the start."
+  },
+  {
+    "id": "reading-nasa",
+    "group": "reading-physics",
+    "title": "NASA Science",
+    "url": "https://science.nasa.gov/",
+    "tags": ["free"],
+    "note": "It's NASA's own science site. Use The Solar System and The Universe in the menu for explainers on planets, stars and galaxies. News &amp; Events has what the missions are finding right now."
+  },
+  {
+    "id": "reading-apod",
+    "group": "reading-physics",
+    "title": "Astronomy Picture of the Day",
+    "url": "https://science.nasa.gov/apod/",
+    "tags": ["free"],
+    "note": "This is nothing but one astronomy image a day, with a short explanation by a professional astronomer. Almost every key word in it is linked to something worth reading. It's been running since 1995, and the Archive link has every one of them. It takes two minutes a day, if that."
+  },
+  {
+    "id": "reading-skytel",
+    "group": "reading-physics",
+    "title": "Sky & Telescope",
+    "url": "https://skyandtelescope.org/",
+    "tags": ["subscription"],
+    "note": "It's the magazine for people who actually look up at the sky. What's visible this month, observing guides and astronomy news are all free to read on the site. The subscription is only for the magazine itself. We'd start with This Week's Sky at a Glance. It's an American magazine, so check the time zone before planning a night around it."
+  },
+  {
+    "id": "reading-plus",
+    "group": "reading-maths",
+    "title": "Plus Magazine",
+    "url": "https://plus.maths.org/",
+    "tags": ["free"],
+    "note": "This is Cambridge's maths magazine for people who aren't mathematicians yet. It explains real maths from the ground up, things like prime numbers, topology and cryptography. Maths in a minute in the menu is the quickest way in. Those are short pieces on one idea each."
+  },
+  {
+    "id": "reading-nrich",
+    "group": "reading-maths",
+    "title": "NRICH",
+    "url": "https://nrich.maths.org/",
+    "tags": ["free"],
+    "note": "It's Cambridge again, but problems this time instead of articles. They're made to make you think rather than drill a method. Pick Students from the menu, then Secondary or Post-16 depending on your class. Post-16 is roughly Classes 11 and 12."
+  },
+  {
+    "id": "reading-aops",
+    "group": "reading-maths",
+    "title": "Art of Problem Solving",
+    "url": "https://artofproblemsolving.com/",
+    "tags": ["free"],
+    "note": "This is pretty much where olympiad maths lives online. The forums and the AoPS Wiki are free. The courses are paid, and you don't need them. If you're preparing for olympiads, our <a href=\"maths\">maths page</a> has the exact AoPS pages to use."
+  },
+  {
+    "id": "reading-featurecolumn",
+    "group": "reading-maths",
+    "title": "AMS Feature Column",
+    "url": "https://mathvoices.ams.org/featurecolumn/",
+    "tags": ["free"],
+    "note": "These are monthly essays from the American Mathematical Society. Each one takes a single idea, like how elliptic curves secure the internet, and works through it properly. It's harder than Plus, but a lot easier than Tao. The Archive goes back years."
+  },
+  {
+    "id": "reading-tao",
+    "group": "reading-maths",
+    "title": "Terence Tao's blog",
+    "url": "https://terrytao.wordpress.com/",
+    "tags": ["free", "hard"],
+    "note": "Terence Tao won the Fields Medal in 2006, and this is him writing about his own research. Most of it is research-level and won't make sense yet, and that's completely fine. Look for the Career advice page and the posts under non-technical. Those are written for anyone."
+  },
+  {
+    "id": "reading-chemistryworld",
+    "group": "reading-chembio",
+    "title": "Chemistry World",
+    "url": "https://www.chemistryworld.com/",
+    "tags": ["signup"],
+    "note": "The Royal Society of Chemistry's magazine, with news, research and features across chemistry. We'd use Collections in the menu. They group articles by theme, like chemical bonding or the periodic table, so it's easier to find something that ties into what you're studying. After a few articles it asks you to pick a way to keep reading. The free guest account is all you need."
+  },
+  {
+    "id": "reading-cen",
+    "group": "reading-chembio",
+    "title": "C&EN",
+    "url": "https://cen.acs.org/",
+    "tags": ["subscription"],
+    "note": "The American Chemical Society's news magazine. It covers chemistry research and the chemical industry. Under Explore in the menu, Chempics and Graphics are the easiest way in. You can read articles for free. Unlimited access comes with a paid ACS membership, which you don't need."
+  },
+  {
+    "id": "reading-pipeline",
+    "group": "reading-chembio",
+    "title": "In the Pipeline",
+    "url": "https://www.science.org/blogs/pipeline",
+    "tags": ["free"],
+    "note": "Derek Lowe has been writing about drug discovery from inside the industry for over twenty years. It's opinionated and funny. We think it's the best look at how chemistry turns into medicine, and why most attempts don't work. It's hosted by <em>Science</em> and free to read. It may ask you to confirm you're human before the page loads."
+  },
+  {
+    "id": "reading-compoundchem",
+    "group": "reading-chembio",
+    "title": "Compound Interest",
+    "url": "https://www.compoundchem.com/",
+    "tags": ["free"],
+    "note": "This is simply chemistry as infographics. Why chillies are hot, what's in your coffee, why fireworks come in different colours. Use the Infographics Index in the menu to browse by topic. Good for five spare minutes, not really for studying."
+  },
+  {
+    "id": "reading-thescientist",
+    "group": "reading-chembio",
+    "title": "The Scientist",
+    "url": "https://www.the-scientist.com/",
+    "tags": ["free"],
+    "note": "It's life-science news and features. It's written for researchers, but it's readable if you're doing Class 11 or 12 biology. Topics in the menu go from Genetics to Neuroscience to Immunology."
+  },
+  {
+    "id": "reading-stat",
+    "group": "reading-chembio",
+    "title": "STAT",
+    "url": "https://www.statnews.com/",
+    "tags": ["partial"],
+    "note": "It's health, medicine and biotech news. We think it's the best place to follow how new drugs and treatments actually get made and approved. Regular articles ask you to make a free account partway through. Anything labelled STAT+ needs a paid subscription, so skip those."
+  },
+  {
+    "id": "reading-spectrum",
+    "group": "reading-cs",
+    "title": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/",
+    "tags": ["free"],
+    "note": "The IEEE's magazine on engineering and tech. It covers computing, robotics, semiconductors and energy. Pick a field from the menu. If you're still in school, we'd start with Explainers and DIY, both in the menu."
+  },
+  {
+    "id": "reading-cacm",
+    "group": "reading-cs",
+    "title": "Communications of the ACM",
+    "url": "https://cacm.acm.org/",
+    "tags": ["free"],
+    "note": "The magazine of the ACM, the main professional body for computer science. Research and Advances is heavy going. News and Opinion are readable for anyone who codes."
+  },
+  {
+    "id": "reading-ars",
+    "group": "reading-cs",
+    "title": "Ars Technica - Science",
+    "url": "https://arstechnica.com/science/",
+    "tags": ["free"],
+    "note": "It's tech and science journalism where the writers actually explain the science instead of rewriting the press release. The link opens the science section. It may ask you to confirm you're human before the page loads."
+  },
+  {
+    "id": "reading-distill",
+    "group": "reading-cs",
+    "title": "Distill",
+    "url": "https://distill.pub/",
+    "tags": ["free", "hard"],
+    "note": "These are interactive, visual explanations of how machine learning works, written by the researchers themselves. It stopped publishing new articles in 2021, but everything's still up. We still think it's some of the clearest writing on the subject. It does assume some maths, mostly linear algebra and probability."
+  },
+  {
+    "id": "reading-hackaday",
+    "group": "reading-cs",
+    "title": "Hackaday",
+    "url": "https://hackaday.com/",
+    "tags": ["free"],
+    "note": "It's electronics and hardware projects people have built, written up every day. It's not structured learning. It's more a steady supply of 'how did they do that', which is often where your own projects start. Hackaday.io in the menu is where people post their full builds."
+  },
+  {
+    "id": "reading-resonance",
+    "group": "reading-india",
+    "title": "Resonance - Journal of Science Education",
+    "url": "https://www.ias.ac.in/Journals/Resonance_Journal_of_Science_Education/",
+    "tags": ["free"],
+    "note": "The Indian Academy of Sciences' journal for science education. It's written by Indian scientists and professors for students and teachers. Physics, maths, chemistry and biology, at the level just above your textbook. Every article is a free PDF on this site. Open Volumes &amp; Issues for back issues, or Classics for famous papers reprinted with commentary. If you're preparing for JEE, NEET or olympiads, this is the one here we'd actually make a habit of."
+  },
+  {
+    "id": "reading-currentscience",
+    "group": "reading-india",
+    "title": "Current Science",
+    "url": "https://www.currentscience.ac.in/",
+    "tags": ["free", "hard"],
+    "note": "It's been published since 1932, with the Indian Academy of Sciences. Most of it is research, and that's hard reading. The General Articles and Review Articles are the readable parts. You can find them through List articles by category. It's free."
+  },
+  {
+    "id": "reading-indiabioscience",
+    "group": "reading-india",
+    "title": "IndiaBioscience",
+    "url": "https://indiabioscience.org/",
+    "tags": ["free"],
+    "note": "It's news, careers and stories from Indian life science. Worth reading if you're thinking about research in India and want to know what it actually looks like day to day. News and Columns in the top menu are the reading. Jobs and Grants show you what a research career here runs on."
+  },
+  {
+    "id": "reading-downtoearth",
+    "group": "reading-india",
+    "title": "Down To Earth",
+    "url": "https://www.downtoearth.org.in/",
+    "tags": ["free"],
+    "note": "It's environment, climate and science policy, focused on India. It's the side of science your syllabus barely covers, like water, air, agriculture and health."
+  },
+  {
+    "id": "reading-thehindu",
+    "group": "reading-india",
+    "title": "The Hindu - Science",
+    "url": "https://www.thehindu.com/sci-tech/science/",
+    "tags": ["partial"],
+    "note": "This is the science section of The Hindu. Articles marked premium need a subscription. The rest are free."
+  },
+  {
+    "id": "reading-arxiv",
+    "group": "reading-research",
+    "title": "arXiv",
+    "url": "https://arxiv.org/",
+    "tags": ["free", "hard"],
+    "note": "This is where most new physics, maths and CS research shows up first, often months before a journal publishes it. Papers here are preprints, so they haven't been peer-reviewed yet. Read them as claims, not settled facts. Pick a field on the front page, then new for today's papers or recent for the past week."
+  },
+  {
+    "id": "reading-plos",
+    "group": "reading-research",
+    "title": "PLOS Biology",
+    "url": "https://journals.plos.org/plosbiology/",
+    "tags": ["free", "hard"],
+    "note": "Open-access biology research from PLOS, free to read in full. PLOS ONE is their journal for every field, and it's free in the same way."
+  },
+  {
+    "id": "reading-elife",
+    "group": "reading-research",
+    "title": "eLife",
+    "url": "https://elifesciences.org/",
+    "tags": ["free", "hard"],
+    "note": "It's open-access biology and medicine. Every paper comes with an eLife assessment. It's a short verdict from the reviewers on what the paper shows and how solid it is. We'd read that first. It's the easiest way into a paper you can't follow yet."
+  },
+  {
+    "id": "reading-sciadv",
+    "group": "reading-research",
+    "title": "Science Advances",
+    "url": "https://www.science.org/journal/sciadv",
+    "tags": ["free", "hard"],
+    "note": "The open-access sister journal of <em>Science</em>. It covers every field and it's free to read. It may ask you to confirm you're human before the page loads."
+  },
+  {
+    "id": "reading-ncomms",
+    "group": "reading-research",
+    "title": "Nature Communications",
+    "url": "https://www.nature.com/ncomms/",
+    "tags": ["free", "hard"],
+    "note": "The open-access sister journal of <em>Nature</em>. It covers every field and it's free to read."
   }
 ];

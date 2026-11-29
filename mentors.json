@@ -1,0 +1,12 @@
+{
+  "cohorts": [
+    {
+      "id": "cohort-1",
+      "title": "Founding mentors",
+      "tag": "cohort 1",
+      "intro": "Our very first batch of mentors, back from July 2026.",
+      "people": [],
+      "unlisted": 0
+    }
+  ]
+}
