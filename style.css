@@ -155,6 +155,21 @@ footer {
   margin-top: 4px;
 }
 
+.footer-links a,
+.footer-communities a,
+.footer-copyright a {
+  text-decoration-color: rgba(211, 211, 211, 0.45);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: opacity var(--fast) var(--ease), text-decoration-color var(--fast) var(--ease);
+}
+
+.footer-links a:hover,
+.footer-communities a:hover,
+.footer-copyright a:hover {
+  text-decoration-color: rgba(211, 211, 211, 0.8);
+}
+
 @media (max-height: 720px) {
   body {
     padding: 10px 0;
