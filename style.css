@@ -201,6 +201,11 @@ body.scrollable-page {
   display: block;
 }
 
+.not-found-code {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
 .guide-container {
   max-width: 800px;
   margin: 0 auto;
