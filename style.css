@@ -384,6 +384,38 @@ body.scrollable-page {
   border-bottom-color: rgba(174, 194, 242, 0.7);
 }
 
+#updates .guide-heads a {
+  border-bottom: none;
+}
+
+.updates-page {
+  overflow-anchor: none;
+}
+
+.updates-page .guide-container {
+  padding-top: max(92px, var(--floating-clearance, 0px));
+}
+
+.home-page {
+  padding-top: var(--floating-clearance, 0px);
+}
+
+@media (max-height: 720px) {
+  .home-page {
+    padding-top: max(10px, var(--floating-clearance, 0px));
+  }
+}
+
+.floating-link {
+  position: absolute;
+  top: 46px;
+  left: 50%;
+  z-index: 1;
+  padding: 8px;
+  white-space: nowrap;
+  transform: translate(-50%, -50%) rotate(var(--floating-tilt, 0deg));
+}
+
 .resource-item {
   margin-bottom: 26px;
 }

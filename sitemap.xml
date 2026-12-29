@@ -25,6 +25,9 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://peerproject.in/updates/</loc>
+  </url>
+  <url>
     <loc>https://peerproject.in/mentorguide</loc>
     <priority>0.8</priority>
   </url>

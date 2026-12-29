@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Peer Project</title>
+    <link>https://peerproject.in/</link>
+    <description>free, student-run peer mentorship programme - updates, resource directory additions, and cohort news.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 29 Nov 2026 06:08:40 +0530</lastBuildDate>
+    <atom:link href="https://peerproject.in/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://peerproject.in/assets/android-chrome-192x192.png</url>
+      <title>The Peer Project</title>
+      <link>https://peerproject.in/</link>
+    </image>
+
+    <item>
+      <title>stuff to read + contributors page</title>
+      <link>https://peerproject.in/resources/reading</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/28c6e720ed5c3cb9072d623a55a7e186a496e8a0"/>
+      <atom:link rel="related" href="https://peerproject.in/contributors"/>
+      <atom:link rel="related" href="https://peerproject.in/mentors"/>
+      <guid isPermaLink="false">tpp-2026-11-29-reading-people</guid>
+      <pubDate>Sun, 29 Nov 2026 06:08:40 +0530</pubDate>
+      <description>we’ve put together a reading list of science magazines, blogs, and journals if you wanna go beyond the syllabus. some interesting stuff in there. the contributors page is up, though we still need to ask everyone how they’d like to be listed.</description>
+    </item>
+
+    <item>
+      <title>cohort 2 applications are coming</title>
+      <link>https://peerproject.in/mentorapply</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/d8790830d5df91dab305714386019a168e1f6136"/>
+      <atom:link rel="related" href="https://peerproject.in/menteeapply"/>
+      <guid isPermaLink="false">tpp-2026-11-17-cohort2-portals</guid>
+      <pubDate>Tue, 17 Nov 2026 16:27:29 +0530</pubDate>
+      <description>the mentor and mentee application pages are ready, but applications aren’t open yet.</description>
+    </item>
+
+    <item>
+      <title>more to explore in research, olympiads, physics and boards</title>
+      <link>https://peerproject.in/resources/</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/d76b389a99e3a4a6d6074781b5600e1bd3278ace"/>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/5939fb530f791f13159a79cc022c8e7068bbdf69"/>
+      <atom:link rel="related" href="https://peerproject.in/resources/extracurriculars"/>
+      <atom:link rel="related" href="https://peerproject.in/resources/physics"/>
+      <atom:link rel="related" href="https://peerproject.in/resources/boards"/>
+      <guid isPermaLink="false">tpp-2026-11-14-resources-update</guid>
+      <pubDate>Sat, 14 Nov 2026 03:30:09 +0530</pubDate>
+      <description>new research / publishing and olympiad resources in the extracurriculars guide; phoXiv and The Science Cube in /physics; DAV and Sahodaya pre-board papers in /boards. we removed the Journal of Emerging Investigators from our listing as we were not exactly sure about it.</description>
+    </item>
+
+    <item>
+      <title>where to start with extracurriculars</title>
+      <link>https://peerproject.in/resources/extracurriculars</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/bbe3fb7406483535cfe0139ab77997abddef4adf"/>
+      <guid isPermaLink="false">tpp-2026-10-14-extracurriculars</guid>
+      <pubDate>Wed, 14 Oct 2026 15:15:04 +0530</pubDate>
+      <description>a simple guide to extracurricular options feasible in India as a high-school student</description>
+    </item>
+
+    <item>
+      <title>six free resources for JEE, NEET and olympiads</title>
+      <link>https://peerproject.in/resources/chemistry</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/f57f6d00010ff56ba75d1c8a77563769d8f5e54f"/>
+      <atom:link rel="related" href="https://peerproject.in/resources/physics"/>
+      <atom:link rel="related" href="https://peerproject.in/resources/maths"/>
+      <guid isPermaLink="false">tpp-2026-10-11-pr3</guid>
+      <pubDate>Sun, 11 Oct 2026 13:31:41 +0530</pubDate>
+      <description>thanks to iTeachChem for sharing six picks: the HBCSE INChO book list, C. V. Kalyan Kumar’s organic chemistry lessons, The Organic Chemistry Tutor, V. V. N. Acharya’s physics lessons, Prof. K. D. Joshi’s JEE maths commentary, and NTA’s IIT-PAL lectures.</description>
+    </item>
+
+    <item>
+      <title>someone to talk to</title>
+      <link>https://peerproject.in/support</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/d3b27ebdd866a8714f6c05732b87bb363bcd6d97"/>
+      <guid isPermaLink="false">tpp-2026-10-10-support</guid>
+      <pubDate>Sat, 10 Oct 2026 23:11:43 +0530</pubDate>
+      <description>if things are getting heavy, we’ve put together a list of free, confidential helplines for students in India.</description>
+    </item>
+
+    <item>
+      <title>resource directory</title>
+      <link>https://peerproject.in/resources/</link>
+      <atom:link rel="related" href="https://github.com/peerprojectin/peerprojectin/commit/49612923702b8a74b76a0bea029fd428e1a24f6e"/>
+      <guid isPermaLink="false">tpp-2026-09-17-resources-launch</guid>
+      <pubDate>Thu, 17 Sep 2026 02:24:44 +0530</pubDate>
+      <description>browse by exam or subject to find study materials and tools. most are free, and we link to the original sources.</description>
+    </item>
+  </channel>
+</rss>
